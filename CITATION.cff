@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated research manuscript."
+title: "OMM Mayurbhanj Statistical, Machine Learning and Deep Learning Analysis"
+authors:
+  - family-names: Nanda
+    given-names: Laxmikanta
+  - family-names: Nandi
+    given-names: Debabrata
+  - family-names: Thakur
+    given-names: Rakesh Ranjan
+version: 0.1.0
+date-released: 2026-12-01
